@@ -1,4 +1,7 @@
-
+@font-face {
+    font-family: 'Cursed Timer ULiL';
+    src: url('font/CursedTimerUlil-Aznm.ttf') format('truetype');
+}
 
 body {
     background-color: #1B244A;
@@ -10,32 +13,33 @@ body {
     display: flex;
     justify-content: space-around;
     margin-top: 5%;
-    margin-left: 160px;
-    margin-right: 160px;
+    margin-left: 10%;
+    margin-right: 10%;
+    gap: 20px;
 }
 
 #score-numbers-home {
     background-color: #080001;
-    width: 420px;
+    width: 100%;
+    max-width: 420px;
     height: 350px;
     color: #f30531;
     font-size: 200px;
     border-radius: 10px;
     line-height: 340px;
     font-family: 'Cursed Timer ULiL';
-
 }
 
 #score-numbers-guest {
     background-color: #080001;
-    width: 420px;
+    width: 100%;
+    max-width: 420px;
     height: 350px;
     color: #f30531;
     font-size: 200px;
     border-radius: 10px;
     line-height: 340px;
     font-family: 'Cursed Timer ULiL';
-
 }
 
 .score-add-element {
@@ -44,7 +48,7 @@ body {
    
 }
 
-#add-score {
+.add-score {
     border: 3px solid #9AABD8;
     border-radius: 10px;
     width: 120px;
@@ -56,7 +60,7 @@ body {
     background-color: #1B244A;
     margin-top: -100px;
     font-family: 'Cursed Timer ULiL';
- 
+
 }
 
 .team-title {
@@ -65,7 +69,7 @@ body {
     height: 40px;
 }
 
-#add-score:hover {
+.add-score:hover {
     color: #41ff01;
     border-color: #41ff01;
 }
@@ -86,4 +90,91 @@ body {
 
 #new-game:hover {
     box-shadow: 0 0 15px red;
+}
+
+/* Responsive design for tablets and smaller screens */
+@media (max-width: 1024px) {
+    .score-element {
+        margin-left: 5%;
+        margin-right: 5%;
+    }
+
+    #score-numbers-home,
+    #score-numbers-guest {
+        max-width: 350px;
+        height: 300px;
+        font-size: 160px;
+        line-height: 290px;
+    }
+
+    .team-title {
+        font-size: 80px;
+    }
+
+    .add-score {
+        width: 100px;
+        height: 90px;
+        font-size: 35px;
+        line-height: 80px;
+    }
+}
+
+/* Responsive design for mobile phones */
+@media (max-width: 768px) {
+    .score-element {
+        flex-direction: column;
+        align-items: center;
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+
+    .score-cards {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    #score-numbers-home,
+    #score-numbers-guest {
+        max-width: 100%;
+        height: 250px;
+        font-size: 140px;
+        line-height: 240px;
+    }
+
+    .team-title {
+        font-size: 60px;
+    }
+
+    .add-score {
+        width: 90px;
+        height: 80px;
+        font-size: 30px;
+    }
+
+    #new-game {
+        width: 220px;
+        height: 70px;
+        font-size: 25px;
+    }
+}
+
+@media (max-width: 480px) {
+    #score-numbers-home,
+    #score-numbers-guest {
+        height: 200px;
+        font-size: 100px;
+        line-height: 190px;
+    }
+
+    .team-title {
+        font-size: 45px;
+    }
+
+    .add-score {
+        width: 70px;
+        height: 65px;
+        font-size: 25px;
+        line-height: 55px;
+        margin-top: -80px;
+    }
 }
